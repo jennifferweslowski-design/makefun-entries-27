@@ -1,12 +1,11 @@
 import os
 
 LINE = (
-    "I stopped between 7 and 8 because Gary pressed every button, "
-    "sighed like I chose this job, and I needed a minute to decide "
-    "which of us was going down."
+    "I'm at 3%, so choose wisely: your boarding pass, or one last "
+    "scroll to confirm that yes, everyone you know is still on holiday."
 )
 
-assert 1 <= len(LINE) <= 160 and "\n" not in LINE
+assert 1 <= len(LINE) <= 140 and "\n" not in LINE
 
 
 def main():
